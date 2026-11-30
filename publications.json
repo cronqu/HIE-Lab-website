@@ -671,7 +671,7 @@
     "url": "https://doi.org/10.3233/978-1-61499-872-3-82"
   },
   {
-    "title": "The MOBile-health and implementation leadership evaluation (MOBILE) nurse study: Developing a testable conceptual model",
+    "title": "The MOBile-Health and Implementation Leadership Evaluation (MOBILE) Nurse Study: Developing a Testable Conceptual Model.",
     "year": 2018,
     "month": null,
     "day": null,
@@ -693,7 +693,7 @@
     "url": "https://doi.org/10.1093/PPAR/PRY032"
   },
   {
-    "title": "Supernurse: Nurses' workarounds informing the design of interactive technologies for home wound care",
+    "title": "SuperNurse: Nurses' Workarounds Informing the Design of Interactive Technologies for Home Wound Care",
     "year": 2017,
     "month": 5,
     "day": 23,
@@ -792,7 +792,7 @@
     "url": "https://doi.org/10.3233/978-1-61499-658-3-715"
   },
   {
-    "title": "Current Trends in Nursing Informatics: Results of an International Survey.",
+    "title": "Current trends in nursing informatics: Results of an international survey",
     "year": 2016,
     "month": null,
     "day": null,
@@ -825,7 +825,7 @@
     "url": "https://doi.org/10.3233/978-1-61499-658-3-940"
   },
   {
-    "title": "Central trends in nursing informatics: students' reflections from International Congress on Nursing Informatics 2014 (Taipei, Taiwan).",
+    "title": "Central Trends in Nursing Informatics",
     "year": 2015,
     "month": 3,
     "day": null,
@@ -836,15 +836,15 @@
     "url": "https://doi.org/10.1097/cin.0000000000000139"
   },
   {
-    "title": "Central Trends in Nursing Informatics",
+    "title": "Central trends in nursing informatics: students' reflections from International Congress on Nursing Informatics 2014 (Taipei, Taiwan).",
     "year": 2015,
-    "month": 3,
+    "month": null,
     "day": null,
-    "date": "2015-03",
-    "date_precision": "month",
-    "vancouver_citation": "TOPAZ M, RONQUILLO C, PRUINELLI L, RAMOS R, PELTONEN L, SIIRALA E, et al. Central Trends in Nursing Informatics. CIN: Computers, Informatics, Nursing. 2015;33(3):85-89.",
-    "doi": "10.1097/cin.0000000000000139",
-    "url": "https://doi.org/10.1097/cin.0000000000000139"
+    "date": "2015",
+    "date_precision": "year",
+    "vancouver_citation": "Central trends in nursing informatics: students' reflections from International Congress on Nursing Informatics 2014 (Taipei, Taiwan). 2015.",
+    "doi": null,
+    "url": ""
   },
   {
     "title": "Access to internet in rural and remote Canada",
