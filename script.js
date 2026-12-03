@@ -253,6 +253,7 @@ function otherOutputs(list, key) {
 
 function paneResearch() {
   const posters = C.feed.filter(f => f.type === 'Poster' && Number(YEAR_OF(f)) >= PAST_CUTOFF());
+  const recruit = (C.recruiting || []).filter(r => r.status);
   const collab = (() => {
     const m = {}, first = {};
     let k = 0;
@@ -262,6 +263,30 @@ function paneResearch() {
   return `<div data-reveal="1" style="padding-top:30px">
   ${C.site.abstractFields === false ? '' : `<div aria-hidden="true" style="position:relative;height:146px;margin-bottom:26px"><div style="position:absolute;inset:0;background-image:radial-gradient(circle at center,var(--mark) 1.1px,transparent 1.4px);background-size:13px 13px;-webkit-mask-image:radial-gradient(38% 122% at 66% 44%,transparent 0 32%,#000 62%);mask-image:radial-gradient(38% 122% at 66% 44%,transparent 0 32%,#000 62%)"></div><span style="position:absolute;left:66%;top:44%;width:8px;height:8px;border-radius:50%;background:var(--lav);transform:translate(-50%,-50%)"></span></div>`}
   <p class="quote" style="font-size:19px;max-width:56ch;margin-bottom:30px">${esc(C.about.researchQuote)}</p>
+  ${recruit.length ? `<div style="margin:0 0 34px;border-top:1px solid var(--line);padding-top:20px">
+    <div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:16px;margin-bottom:16px">
+      <h3 class="hd" style="margin:0">Currently recruiting</h3>
+      <p style="font:300 11.5px Ubuntu,sans-serif;letter-spacing:.06em;color:var(--muted);margin:0">Studies open to participants. Select a poster to read the study details and take part.</p>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:24px 44px">
+      ${recruit.map(r => `<div style="display:grid;grid-template-columns:96px 1fr;gap:18px;align-items:start">
+        ${r.thumb && r.studyUrl ? `<a href="${esc(r.studyUrl)}" target="_blank" rel="noopener" aria-label="Open the study page for ${esc(r.title)}" style="display:block"><img src="${esc(r.thumb)}" alt="Recruitment poster for ${esc(r.title)}" loading="lazy" style="display:block;width:96px;height:auto;border:1px solid var(--line)"></a>` : `<div aria-hidden="true" style="width:96px;aspect-ratio:3/4;border:1px dashed var(--line2);display:flex;align-items:center;justify-content:center;text-align:center;padding:6px;font:500 8.5px Ubuntu,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)">Poster coming soon</div>`}
+        <div style="min-width:0">
+          <p style="display:flex;align-items:center;gap:7px;font:500 9.5px Ubuntu,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--ink);margin:0 0 6px"><span class="dot" style="background:var(--lav)"></span>${esc(r.status)}</p>
+          <h4 style="font:400 17px/1.38 'Source Serif 4',serif;color:var(--ink);margin:0 0 8px;text-wrap:pretty">${esc(r.title)}</h4>
+          <p style="font:300 13px/1.65 Ubuntu,sans-serif;margin:0 0 6px;max-width:62ch">${esc(r.summary)}</p>
+          ${r.eligibility ? `<p style="font:300 12px/1.6 Ubuntu,sans-serif;margin:0 0 4px;max-width:62ch"><span style="font-weight:500">Who can take part:</span> ${esc(r.eligibility)}</p>` : ''}
+          ${r.involves ? `<p style="font:300 12px/1.6 Ubuntu,sans-serif;margin:0 0 4px;max-width:62ch"><span style="font-weight:500">What it involves:</span> ${esc(r.involves)}</p>` : ''}
+          ${r.team ? `<p style="font:300 11px/1.6 Ubuntu,sans-serif;letter-spacing:.05em;color:var(--muted);margin:0 0 4px">Research team: ${esc(r.team)}${r.ethics ? ' · ' + esc(r.ethics) : ''}</p>` : ''}
+          ${r.studyUrl || r.poster || r.contact ? `<div style="display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:6px">
+            ${r.studyUrl ? `<a class="link" style="font-size:8.5px" href="${esc(r.studyUrl)}" target="_blank" rel="noopener">Study page and consent</a>` : ''}
+            ${r.poster ? `<a class="link" style="font-size:8.5px" href="${esc(r.poster)}" target="_blank" rel="noopener">Poster (PDF)</a>` : ''}
+            ${r.contact ? `<a class="link" style="font-size:8.5px" href="mailto:${esc(r.contact)}">Contact the team</a>` : ''}
+          </div>` : ''}
+        </div>
+      </div>`).join('')}
+    </div>
+  </div>` : ''}
   ${C.projects.map(p => `<div style="border-top:1px solid var(--line);padding:24px 0 28px;display:grid;grid-template-columns:150px 1fr;gap:26px">
     <div>
       <p style="display:flex;align-items:center;gap:7px;font:500 9.5px Ubuntu,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--ink);margin:0 0 8px"><span class="dot" style="background:${p.color}"></span>${esc(p.status)}</p>

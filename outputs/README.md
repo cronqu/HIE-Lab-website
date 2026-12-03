@@ -13,3 +13,5 @@ Naming: no spaces (replace with hyphens). Paths are case-sensitive. Renaming a f
 | 2026-NETNEP-poster_Forsyth_simDEI-SR.pdf | 2026-10-28 |
 | 2026-NETNEP-poster_Chu_NI-dighealtheduc-SR.pdf | 2026-10-28 |
 | 2026-NETNEP-poster_Ronquillo_AIWR-LANTERN.pdf | 2026-10-28 |
+| 2026-Nov-recruitment-poster_Yildirim_RemoteBP-OlderAdults.pdf | 2026-12-02 |
+| 2026-Nov-HINT322-course-flyer.pdf | 2026-12-02 |

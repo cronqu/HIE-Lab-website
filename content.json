@@ -124,6 +124,58 @@
   ],
   "feed": [
     {
+      "date": "JAN 2027",
+      "type": "Lab",
+      "title": "Rita Kobb Nursing & Health Informatics National Symposium 2027",
+      "venue": "University of Florida, Gainesville · Friday 29 Jan 2027 · Beyond the Algorithm: Nursing Leadership, Health System Readiness and Responsible AI Innovation · Free, registration open",
+      "href": "https://nursing.ufl.edu/students/calendar-of-events/kobb-symposium/",
+      "actions": [
+        {
+          "label": "Symposium page",
+          "href": "https://nursing.ufl.edu/students/calendar-of-events/kobb-symposium/"
+        }
+      ]
+    },
+    {
+      "date": "DEC 2026",
+      "type": "Project",
+      "title": "Beyond Time Saved: Investigating How AI Scribes Unlock New Clinical Capabilities and Reshape Nursing Practice in First Nations Home Care",
+      "venue": "UBC AI & Health Fellows award. Interviews and focus groups with nurses, allied health professionals, managers and community partners, in partnership with First Nations communities in Alberta.",
+      "href": "#/research",
+      "actions": [
+        {
+          "label": "Research",
+          "href": "#/research"
+        }
+      ]
+    },
+    {
+      "date": "NOV 2026",
+      "type": "Lab",
+      "title": "New course: HINT_O 322, Topics in Applied Clinical Informatics & Digital Health",
+      "venue": "UBC Okanagan · Winter Term 2 (Jan 2027) · Tuesdays 2 to 5 pm · open to students with third-year standing and above",
+      "href": "outputs/2026-Nov-HINT322-course-flyer.pdf",
+      "actions": [
+        {
+          "label": "View flyer",
+          "href": "outputs/2026-Nov-HINT322-course-flyer.pdf"
+        }
+      ]
+    },
+    {
+      "date": "OCT 2026",
+      "type": "Talk",
+      "title": "Introduction to recent discourses on artificial intelligence in nursing and health care",
+      "venue": "Central international keynote · XXX Seminario Internacional de Cuidado · Faculty of Nursing, Universidad Nacional de Colombia · Bogotá, Colombia · 22 Oct 2026",
+      "href": "https://enfermeria.bogota.unal.edu.co/menu-principal/extension/actividades/seminario-internacional-de-cuidado/",
+      "actions": [
+        {
+          "label": "Seminar page",
+          "href": "https://enfermeria.bogota.unal.edu.co/menu-principal/extension/actividades/seminario-internacional-de-cuidado/"
+        }
+      ]
+    },
+    {
       "date": "NOV 2026",
       "type": "Poster",
       "title": "From AI Literacy to AI Agents: Building Preparedness Across Undergraduate and Graduate Nursing Education",
@@ -752,6 +804,21 @@
   ],
   "gallery": [
     {
+      "src": "assets/images/gallery/2026Nov_NETNEP-Forsyth.jpg",
+      "cap": "Proud supervisor with recent MSN grad Kim Forsyth at NETNEP 2026",
+      "w": 300
+    },
+    {
+      "src": "assets/images/gallery/2026Nov_NETNEP-poster-session.jpg",
+      "cap": "At the NETNEP 2026 poster session, Edinburgh, UK",
+      "w": 300
+    },
+    {
+      "src": "assets/images/gallery/2026Oct_Farewell-dinner.jpg",
+      "cap": "Farewell lab dinner for Jianan’s visiting PhD stint in Kelowna",
+      "w": 300
+    },
+    {
       "src": "assets/images/gallery/HIELAB-dinner-Aug2026.jpg",
       "cap": "HIE Lab Dinner, Summer 2026, Kelowna, Canada",
       "w": 300
@@ -851,5 +918,35 @@
     "Sturgess": "Kathryn Sturgess",
     "Willson": "Melanie Willson",
     "Wilson": "Ryan Wilson"
-  }
+  },
+  "recruiting": [
+    {
+      "short": "Remote BP",
+      "status": "Recruiting now · across Canada",
+      "title": "Older Adults’ Experiences with Remote Blood Pressure Monitoring",
+      "summary": "A qualitative study of how older adults use, accept and get support for remote blood pressure monitoring, led from the UBC Okanagan School of Nursing.",
+      "eligibility": "Aged 65 or older, living in Canada, with at least four weeks of experience in a remote blood pressure monitoring program (past or current), and able to communicate in English.",
+      "involves": "One 20 to 30 minute interview online by UBC Zoom, audio-recorded with consent. Eligible participants receive a $10 electronic grocery gift card.",
+      "team": "Ronquillo (principal investigator), Yıldırım, Rush, Tran, Mak",
+      "ethics": "UBC REB H25-02249",
+      "thumb": "assets/images/recruiting/remote-bp-older-adults-poster-thumb.jpg",
+      "studyUrl": "https://ubc.ca1.qualtrics.com/jfe/form/SV_1Aglm77ZAvHjnLM",
+      "poster": "outputs/2026-Nov-recruitment-poster_Yildirim_RemoteBP-OlderAdults.pdf",
+      "contact": "hilal.yildirim@ubc.ca"
+    },
+    {
+      "short": "Thinking Aloud with AI",
+      "status": "Recruiting soon",
+      "title": "Thinking Aloud with AI: nursing students’ cognitive processes using GenAI for clinical reasoning",
+      "summary": "What actually happens in an undergraduate nursing student’s head when they reach for a generative AI tool during a complex clinical reasoning task.",
+      "eligibility": "",
+      "involves": "",
+      "team": "",
+      "ethics": "",
+      "thumb": "",
+      "studyUrl": "",
+      "poster": "",
+      "contact": ""
+    }
+  ]
 }
