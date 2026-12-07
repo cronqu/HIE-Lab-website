@@ -11,6 +11,17 @@
     "url": "https://doi.org/10.1016/j.ijnurstu.2026.105722"
   },
   {
+    "title": "The re‐Humanization Gap: Ambient Artificial Intelligence Scribes, Nursing Documentation, and the Future of Relational Care",
+    "year": 2026,
+    "month": 12,
+    "day": 4,
+    "date": "2026-12-04",
+    "date_precision": "day",
+    "vancouver_citation": "Michalowski M, Pruinelli L, Peltonen L, Topaz M, Ronquillo C. The re‐Humanization Gap: Ambient Artificial Intelligence Scribes, Nursing Documentation, and the Future of Relational Care. Journal of Advanced Nursing. 2026.",
+    "doi": "10.1111/jan.70854",
+    "url": "https://doi.org/10.1111/jan.70854"
+  },
+  {
     "title": "Integrating diversity, equity, and inclusion in generative AI applications for healthcare education: a scoping review",
     "year": 2026,
     "month": 11,
@@ -660,7 +671,7 @@
     "url": "https://doi.org/10.1017/S0266462318002441"
   },
   {
-    "title": "Building Capacity in Student and Emerging Nursing Informatics Professionals Through Participation in an International Community of Practice.",
+    "title": "Building capacity in student and emerging nursing informatics professionals through participation in an international community of practice",
     "year": 2018,
     "month": null,
     "day": null,
@@ -693,7 +704,7 @@
     "url": "https://doi.org/10.1093/PPAR/PRY032"
   },
   {
-    "title": "SuperNurse: Nurses' Workarounds Informing the Design of Interactive Technologies for Home Wound Care",
+    "title": "Supernurse: Nurses' workarounds informing the design of interactive technologies for home wound care",
     "year": 2017,
     "month": 5,
     "day": 23,
@@ -825,7 +836,7 @@
     "url": "https://doi.org/10.3233/978-1-61499-658-3-940"
   },
   {
-    "title": "Central Trends in Nursing Informatics",
+    "title": "Central trends in nursing informatics: students' reflections from International Congress on Nursing Informatics 2014 (Taipei, Taiwan).",
     "year": 2015,
     "month": 3,
     "day": null,
@@ -836,15 +847,15 @@
     "url": "https://doi.org/10.1097/cin.0000000000000139"
   },
   {
-    "title": "Central trends in nursing informatics: students' reflections from International Congress on Nursing Informatics 2014 (Taipei, Taiwan).",
+    "title": "Central Trends in Nursing Informatics",
     "year": 2015,
-    "month": null,
+    "month": 3,
     "day": null,
-    "date": "2015",
-    "date_precision": "year",
-    "vancouver_citation": "Central trends in nursing informatics: students' reflections from International Congress on Nursing Informatics 2014 (Taipei, Taiwan). 2015.",
-    "doi": null,
-    "url": ""
+    "date": "2015-03",
+    "date_precision": "month",
+    "vancouver_citation": "TOPAZ M, RONQUILLO C, PRUINELLI L, RAMOS R, PELTONEN L, SIIRALA E, et al. Central Trends in Nursing Informatics. CIN: Computers, Informatics, Nursing. 2015;33(3):85-89.",
+    "doi": "10.1097/cin.0000000000000139",
+    "url": "https://doi.org/10.1097/cin.0000000000000139"
   },
   {
     "title": "Access to internet in rural and remote Canada",
@@ -913,7 +924,7 @@
     "url": "https://doi.org/10.1111/j.1440-1800.2011.00545.x"
   },
   {
-    "title": "Migration and \"low-skilled\" workers in destination countries.",
+    "title": "Migration and \"Low-Skilled\" Workers in Destination Countries",
     "year": 2011,
     "month": 6,
     "day": 7,
