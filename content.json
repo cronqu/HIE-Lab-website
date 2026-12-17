@@ -26,8 +26,8 @@
         "url": "https://www.linkedin.com/in/cronquillo/"
       }
     ],
-    "headlineImage": "Algorithmic memory",
-    "leadPaperDoi": "",
+    "headlineImage": "Ways of Seeing",
+    "leadPaperDoi": "10.1111/jan.70854",
     "showFigures": true,
     "abstractFields": true,
     "marginalia": true,
@@ -891,6 +891,17 @@
       "coHref": "https://digital-dialogues.co.uk/",
       "pageHref": "https://betterimagesofai.org/images?artist=FannyMaurel&title=AmbientScribes",
       "alt": "The image shows a superimposition of colourful illustrations representing different objects in a secretariat: in the background, printed minutes. Above, the hands of a medical secretary typing on her keyboard, the hands of another stamping envelopes. The headset and foot pedal in the foreground are essential tools for typing. In the foreground, the red zig-zags typical of ambient scribe errors streak across the image."
+    },
+    {
+      "title": "Ways of Seeing",
+      "local": "assets/images/headlines/NadiaPiet-WaysofSeeing-640x272.png",
+      "ar": "640/272",
+      "artist": "Nadia Piet",
+      "artistHref": "https://nadiapiet.com/",
+      "coName": "Archival Images of AI + AIxDESIGN",
+      "coHref": "https://aixdesign.co/posts/archival-images-of-ai",
+      "pageHref": "https://betterimagesofai.org/images?artist=NadiaPiet&title=WaysofSeeing",
+      "alt": "Diptych contrasting a whimsical pastel scene with large brown rabbits, a rainbow, and a girl in a red dress on the left, and a grid of numbered superpixels on the right - emphasizing the difference between emotive seeing and analytical interpretation."
     }
   ],
   "coLinks": {},
